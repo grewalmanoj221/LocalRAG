@@ -1,0 +1,6 @@
+huggingface
+langchain
+langchain_huggingface
+langchain_core
+transformers
+gradio
